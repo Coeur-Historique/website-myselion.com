@@ -26,6 +26,14 @@ site. Seul changement de fond : l'hébergeur des mentions légales (Odoo → Ver
 - Vercel : créer le projet (variable `SHELL_READ_TOKEN`, voir `vercel.json`), puis la procédure
   `myselion4nonprofit/docs/procedure/verification-hebdomadaire-site.md` avant la bascule DNS.
 
+## Mettre à jour le shell
+
+Chaque montée de version de `@coeur-historique/website-shell` suit la procédure de la section
+« Mettre à jour le shell dans un site » du README de `website-admin-shell`
+(https://github.com/Coeur-Historique/website-admin-shell#mettre-à-jour-le-shell-dans-un-site) :
+branche dédiée depuis `origin/main`, commit du shell dans `package.json`, `npm install`,
+`npm run build` sans erreur avec `dist/quality-report.json` vert, puis PR.
+
 ## Développement
 
 ```bash
