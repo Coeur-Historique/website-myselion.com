@@ -1,14 +1,16 @@
 ---
 import Page from '../../layouts/Page.astro';
 import ContactPageContent from '../../components/contact/ContactPageContent.astro';
-import { t } from '../../i18n';
 import { localeStaticPaths, type SiteLocale } from '../../i18n/contenu';
-import { ENTITY_NAME } from '../../site.variables';
+import { SITE_VARIABLES } from '../../site.variables';
+import { contactPageMeta } from '@coeur-historique/website-shell/contact';
 
 export const getStaticPaths = localeStaticPaths;
 const lang = Astro.params.lang as SiteLocale;
+// Titre et description de la page de contact produits par le shell (contrôle contact, 02/12/2026).
+const meta = contactPageMeta(SITE_VARIABLES, lang);
 ---
 
-<Page title={t('contact.meta.title', lang).replace('{name}', ENTITY_NAME)} description={t('contact.meta.description', lang)}>
+<Page title={meta.title} description={meta.description}>
   <ContactPageContent lang={lang} />
 </Page>

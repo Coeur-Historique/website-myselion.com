@@ -12,6 +12,8 @@ export const SITE_VARIABLES: SiteConfig = {
   slogan: "Tout votre business sur une plateforme",
   description: "mySelion : plateforme de gestion complète, intégrée et évolutive. Facturation, achats, comptabilité, TVA et administration, déployée en 1 heure.",
   legalForm: "SRL",
+  // Date de début de l'entité à la BCE (fiche d'entreprise schema.org, 02/12/2026).
+  foundingDate: "2014-07-17",
   legalDenomination: "GROUPE SELION srl.",
   themeClass: "theme-myselion",
   favicon: "/favicon-myselion.png",
@@ -53,6 +55,8 @@ export const SITE_VARIABLES: SiteConfig = {
     email: "info@myselion.com",
     emailUrl: "mailto:info@myselion.com",
     address: "Rue Velbruck 6, 4000 Liège, Belgique",
+    // Coordonnées GPS du siège (OpenStreetMap, 02/12/2026) : fiche d'entreprise schema.org.
+    geo: { latitude: 50.6469805, longitude: 5.5793712 },
     // Plan Google Maps de la page contact standard (shell-contact).
     mapQuery: "mySelion, Rue Velbruck 6, 4000 Liège",
     tvaNumber: "BE0556676367",
