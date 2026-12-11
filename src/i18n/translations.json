@@ -532,18 +532,18 @@
     "es": "Este texto es un ejemplo que debe sustituirse por el contenido real de la página de inicio."
   },
   "contact.meta.title": {
-    "fr": "Contact – {name}",
-    "en": "Contact – {name}",
-    "nl": "Contact – {name}",
-    "de": "Kontakt – {name}",
-    "es": "Contacto – {name}"
+    "fr": "Contacter mySelion à Liège – {name}",
+    "en": "Contact mySelion in Liège – {name}",
+    "nl": "Contact met mySelion in Luik – {name}",
+    "de": "Kontakt zu mySelion in Lüttich – {name}",
+    "es": "Contactar con mySelion en Lieja – {name}"
   },
   "contact.meta.description": {
-    "fr": "Contactez-nous.",
-    "en": "Contact us.",
-    "nl": "Neem contact met ons op.",
-    "de": "Kontaktieren Sie uns.",
-    "es": "Contáctenos."
+    "fr": "Contactez mySelion, la plateforme de gestion de GROUPE SELION srl. à Liège : téléphone +32 4 295 20 63, e-mail ou formulaire de contact.",
+    "en": "Contact mySelion, the management platform of GROUPE SELION srl. in Liège: phone +32 4 295 20 63, email or contact form.",
+    "nl": "Neem contact op met mySelion, het beheerplatform van GROUPE SELION srl. in Luik: telefoon +32 4 295 20 63, e-mail of contactformulier.",
+    "de": "Kontaktieren Sie mySelion, die Verwaltungsplattform der GROUPE SELION srl. in Lüttich: Telefon +32 4 295 20 63, E-Mail oder Kontaktformular.",
+    "es": "Contacte con mySelion, la plataforma de gestión de GROUPE SELION srl. en Lieja: teléfono +32 4 295 20 63, correo electrónico o formulario de contacto."
   },
   "contact.badge": {
     "fr": "Une équipe à votre écoute",
